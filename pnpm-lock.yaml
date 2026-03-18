@@ -7,6 +7,11 @@ settings:
 overrides:
   relay-runtime: 20.1.1
 
+patchedDependencies:
+  rollup@4.59.0:
+    hash: 0368b19c76b93e9f97893342f978befd8c987de422dcc67333e8501f7ef70038
+    path: patches/rollup@4.59.0.patch
+
 importers:
 
   .:
@@ -8727,7 +8732,7 @@ snapshots:
 
   retry@0.13.1: {}
 
-  rollup@4.59.0:
+  rollup@4.59.0(patch_hash=0368b19c76b93e9f97893342f978befd8c987de422dcc67333e8501f7ef70038):
     dependencies:
       '@types/estree': 1.0.8
     optionalDependencies:
@@ -8971,7 +8976,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.3)
       picomatch: 4.0.3
       postcss: 8.5.8
-      rollup: 4.59.0
+      rollup: 4.59.0(patch_hash=0368b19c76b93e9f97893342f978befd8c987de422dcc67333e8501f7ef70038)
       tinyglobby: 0.2.15
     optionalDependencies:
       '@types/node': 20.19.37

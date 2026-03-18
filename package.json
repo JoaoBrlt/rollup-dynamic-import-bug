@@ -37,6 +37,9 @@
   "pnpm": {
     "overrides": {
       "relay-runtime": "20.1.1"
+    },
+    "patchedDependencies": {
+      "rollup@4.59.0": "patches/rollup@4.59.0.patch"
     }
   }
 }

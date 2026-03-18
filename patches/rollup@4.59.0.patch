@@ -1,0 +1,15 @@
+diff --git a/dist/es/shared/node-entry.js b/dist/es/shared/node-entry.js
+index 4ea9f46af948027405e45d5aab2abca9eac8cd90..7495949dffe73d759e6d06720b578e13a9d55cd3 100644
+--- a/dist/es/shared/node-entry.js
++++ b/dist/es/shared/node-entry.js
+@@ -19594,7 +19594,9 @@ function getDynamicallyDependentEntriesByDynamicEntry(dependentEntriesByModule,
+             getDynamicImporters(dynamicEntry),
+             dynamicEntry.implicitlyLoadedAfter
+         ])) {
+-            for (const entry of dependentEntriesByModule.get(importer)) {
++            const importerEntries = dependentEntriesByModule.get(importer);
++            if (!importerEntries) continue;
++            for (const entry of importerEntries) {
+                 dynamicallyDependentEntries.add(entry);
+             }
+         }
