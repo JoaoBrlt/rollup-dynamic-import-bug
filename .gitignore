@@ -1,0 +1,21 @@
+# Outputs
+dist/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
