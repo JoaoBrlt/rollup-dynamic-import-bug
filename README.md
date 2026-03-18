@@ -46,3 +46,23 @@ dependentEntriesByModule.get is not a function or its return value is not iterab
     at async Object.buildApp (file:///home/joaobrlt/projects/rollup-dynamic-import-bug/node_modules/.pnpm/vite@7.3.1_@types+node@20.19.37/node_modules/vite/dist/node/chunks/config.js:33897:153)
 ELIFECYCLE Command failed with exit code 1.
 ```
+
+## Test the proposed patch
+
+- Checkout the `patch` branch:
+
+```bash
+git checkout patch
+```
+
+- Re-install the dependencies:
+
+```bash
+pnpm install
+```
+
+- Build the project:
+
+```bash
+pnpm run build
+```
